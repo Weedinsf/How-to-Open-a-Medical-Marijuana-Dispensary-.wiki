@@ -1,4 +1,4 @@
-**This article is written to tell you the importance of marijuana plant. Also, you get to know the formalities to open a medical marijuana dispensary. **
+This article is written to tell you the importance of marijuana plant. Also, you get to know the formalities to open a medical marijuana dispensary. 
 
 The number of medical marijuana dispensaries in every marijuana permitting state is growing and the reason behind the growth is not hidden from anyone. The reason behind the growth is the medicinal properties, which forced the people to change their attitude towards this drug. 
 
