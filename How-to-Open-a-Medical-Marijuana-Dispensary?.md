@@ -8,7 +8,7 @@ The use of marijuana for intoxication purpose was ignored for sometime, however,
 
 The research over marijuana in the recent times has proven that it holds medicinal properties and could be used for the treatment of health problems which are declared as incurable. Two of the health problems that could be treated with its use includes cancer and AIDS, which until date have no proper treatment. 
 
-Patients suffering from these diseases have shown improvement in their condition after the use of marijuana and this is why you are seeing more and more **[Medical Marijuana Dispensaries Los Angeles](http://www.weedinla.com/dispensaries)**, where this drug's use is legal. Other than the above health problems, marijuana could be used for the treatment of health problems such as brain tumors, Alzheimer's disease, brain tumors, glaucoma and respiratory diseases. 
+Patients suffering from these diseases have shown improvement in their condition after the use of marijuana and this is why you are seeing more and more **[Medical Marijuana Dispensaries in San Francisco](http://www.weedinsf.com/dispensaries)**, where this drug's use is legal. Other than the above health problems, marijuana could be used for the treatment of health problems such as brain tumors, Alzheimer's disease, brain tumors, glaucoma and respiratory diseases. 
 
 The medicinal benefits offered by this drug has pushed the state governments of many US states to legalize this drug's use. The count of those states is growing and one day its use will become legal in all the US states. You can't get marijuana at just any medical store as those are not allowed to sell this drug. There are selected pharmacies, which are provided with the permission to sell this drug. 
 
